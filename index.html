@@ -3,21 +3,71 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ResQLink - Smart Road Accident Detection & Alert Device</title>
+    <title>ACC2NOT - Life-Saving AI Mobility Companion</title>
     <meta
       name="description"
-      content="ResQLink is an IoT-based safety device for 2-wheelers and 4-wheelers that detects road accidents and instantly alerts family, hospitals, and police."
+      content="ACC2NOT is an AI-powered life-saving mobility companion for every vehicle. Built-in accident detection, emergency response, driver fatigue monitoring, and AI voice assistance."
+    />
+    
+    <!-- Premium Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- Premium Preloader -->
+    <div class="preloader">
+      <div class="preloader-content">
+        <div class="preloader-logo-wrapper">
+          <img
+            src="images/ResQLink logo.png"
+            alt="ACC2NOT logo"
+            class="preloader-logo"
+          />
+        </div>
+        <div class="preloader-status-container">
+          <div class="preloader-status-step" id="preloader-step">> Initializing ACC2NOT AI Core...</div>
+        </div>
+        <div class="preloader-bar-bg">
+          <div class="preloader-bar" id="preloader-progress-bar"></div>
+        </div>
+        <div class="preloader-percentage" id="preloader-percentage">00%</div>
+      </div>
+    </div>
+
+    <!-- Custom Trailing Cursor (Disabled on mobile in CSS) -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Global Noise Overlay for Texture -->
+    <div class="noise-overlay"></div>
+
+    <!-- Glowing Background Lights -->
+    <div class="light-leak glow-1"></div>
+    <div class="light-leak glow-2"></div>
+
+    <!-- Navigation Header -->
     <header class="site-header">
       <div class="container nav-container">
         <a href="#home" class="logo logo-link">
           <div class="logo-circle">
-            <img src="images/ResQLink logo.png" alt="ResQLink logo" class="logo-image" />
+            <img
+              src="images/ResQLink logo.png"
+              alt="ACC2NOT logo"
+              class="logo-image"
+            />
           </div>
-          <span class="logo-text">ResQLink</span>
+          <span class="logo-text">ACC2NOT</span>
         </a>
         <button class="nav-toggle" aria-label="Toggle navigation">
           <span></span>
@@ -26,76 +76,99 @@
         </button>
         <nav class="nav">
           <a href="#home" class="nav-link active">Home</a>
+          <a href="#problem" class="nav-link">Problem</a>
+          <a href="#solution" class="nav-link">Meet ACC2NOT</a>
+          <a href="#how-it-works" class="nav-link">How It Works</a>
+          <a href="#simulator" class="nav-link">Simulator</a>
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#comparison" class="nav-link">Why ACC2NOT</a>
           <a href="#contact" class="nav-link">Contact</a>
+          <a
+            href="https://forms.gle/tWVrRKinJT69oQB28"
+            class="btn primary-btn nav-cta"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Join Waitlist
+          </a>
         </nav>
       </div>
     </header>
 
     <main>
-      <!-- Hero / Home Section -->
+      <!-- Hero Section -->
       <section id="home" class="hero">
         <div class="container hero-grid">
           <div class="hero-content">
-            <h1>ResQLink - Because Every Second After an Accident Matters</h1>
-            <p class="hero-subtitle">
-              An intelligent IoT device for <strong>2, 3 and 4wheelers</strong> that
-              <strong>detects road accidents</strong> and instantly alerts
-              <strong>relatives, hospitals, and police</strong> so help reaches the injured
-              in time and lives can be saved. It fits neatly into a car dashboard and comes
-              in attractive designs like flower pots, clocks and more, while the 2 wheeler
-              version is compact and easy to mount.
+            <div class="hero-tag animate-in" data-animation="fade-in-up">
+              <span class="pulse-dot"></span> ACC2NOT MOBILITY SECURITY
+            </div>
+            <h1 class="hero-title animate-in" data-animation="fade-in-up">
+              Your Intelligent Companion.<br />Your Silent Guardian.<br /><span class="text-glow-crimson">Your Lifesaver.</span>
+            </h1>
+            <p class="hero-subtitle animate-in" data-animation="fade-in-up">
+              AI-powered accident detection, emergency response, driver monitoring, and voice assistance—built into a single smart device for every vehicle. Presenting the ultimate life-saving AI mobility companion.
             </p>
-            <div class="hero-cta">
+            <div class="hero-cta animate-in" data-animation="fade-in-up">
               <a
                 href="https://forms.gle/tWVrRKinJT69oQB28"
-                class="btn primary-btn"
+                class="btn primary-btn btn-magnetic"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Wishlist Form
+                Join Waitlist <i class="fas fa-arrow-right"></i>
               </a>
-              <a href="#features" class="btn ghost-btn">See Features</a>
+              <a href="#simulator" class="btn ghost-btn btn-magnetic">Watch Demo</a>
             </div>
-            <div class="hero-highlights">
-              <div class="highlight-item">
-                <span class="highlight-label">For 2, 3 &amp; 4 Wheelers</span>
-                <span class="highlight-value">Universal Fit</span>
+            
+            <!-- Key Metrics Panel -->
+            <div class="hero-metrics animate-in" data-animation="fade-in-up">
+              <div class="metric-badge mouse-glow">
+                <span class="metric-icon">🚨</span>
+                <span class="metric-text">Detect accidents instantly</span>
               </div>
-              <div class="highlight-item">
-                <span class="highlight-label">Instant Alerts</span>
-                <span class="highlight-value">Relatives, Hospitals, Police</span>
+              <div class="metric-badge mouse-glow">
+                <span class="metric-icon">📍</span>
+                <span class="metric-text">Share live GPS automatically</span>
               </div>
-              <div class="highlight-item">
-                <span class="highlight-label">IoT Powered</span>
-                <span class="highlight-value">Smart Sensors &amp; Connectivity</span>
+              <div class="metric-badge mouse-glow">
+                <span class="metric-icon">👁️</span>
+                <span class="metric-text">Monitor driver fatigue in real time</span>
+              </div>
+              <div class="metric-badge mouse-glow">
+                <span class="metric-icon">🤖</span>
+                <span class="metric-text">AI companion for safer journeys</span>
+              </div>
+              <div class="metric-badge mouse-glow">
+                <span class="metric-icon">❤️</span>
+                <span class="metric-text">Protect drivers & passengers</span>
               </div>
             </div>
           </div>
 
-          <div class="hero-media">
-            <div class="product-card">
+          <div class="hero-media animate-in" data-animation="fade-in-down">
+            <div class="product-card tilt-element">
               <div class="product-image-wrapper">
+                <!-- Displays first OpenAI concept image as main device design -->
                 <img
-                  src="images/model1.png"
-                  alt="ResQLink device installed in vehicle"
+                  src="images/device image.png"
+                  alt="ACC2NOT AI Companion device"
                   class="product-image main-product-image"
                 />
-                <img
-                  src="images/model2.png"
-                  alt="ResQLink device close-up"
-                  class="product-image secondary-product-image"
-                />
+                <div class="image-gradient-cover"></div>
               </div>
               <div class="product-info">
-                <h2>ResQLink Device</h2>
+                <div class="product-header">
+                  <h2>ACC2NOT Safety Hub</h2>
+                  <span class="badge">ACTIVE</span>
+                </div>
                 <p>
-                  Compact, rugged, and designed to stay connected so it can speak for you
-                  when you can’t.
+                  A premium AI mobility companion designed to continuously oversee cabin and road telemetry to deliver life-saving responses.
                 </p>
                 <ul class="product-tags">
-                  <li>IoT Enabled</li>
-                  <li>Multi‑Sensor</li>
-                  <li>Real‑Time Alerts</li>
+                  <li><i class="fas fa-brain"></i> AI Core</li>
+                  <li><i class="fas fa-satellite-dish"></i> GPS Alert</li>
+                  <li><i class="fas fa-eye"></i> Driver Camera</li>
                 </ul>
               </div>
             </div>
@@ -103,173 +176,776 @@
         </div>
       </section>
 
-      <!-- Features Section -->
-      <section id="features" class="section section-alt">
+      <!-- Problem Section -->
+      <section id="problem" class="section section-alt">
         <div class="container">
-          <div class="section-header">
-            <h2>Key Features</h2>
+          <div class="section-header animate-in" data-animation="fade-in-up">
+            <span class="section-tag">THE CRITICAL PROBLEM</span>
+            <h2>Every Minute Matters After an Accident</h2>
             <p>
-              Short, clear points that explain what ResQLink does and why it matters.
+              Millions of road accidents occur every year. The biggest challenge isn't always the crash itself—it is the fatal delay in getting immediate medical help.
             </p>
           </div>
 
-          <div class="features-grid">
-            <div class="feature-card">
-              <h3>Accident Detection</h3>
-              <p>
-                Uses multiple sensors (impact, motion, and more IoT inputs) to detect when a
-                serious accident has occurred.
-              </p>
+          <div class="problem-grid">
+            <div class="problem-card mouse-glow animate-in" data-animation="fade-in-up">
+              <span class="problem-mark">❌</span>
+              <h3>Victims Become Unconscious</h3>
+              <p>Crash victims are often left unable to call for help, leaving them stranded in critical condition.</p>
             </div>
-            <div class="feature-card">
-              <h3>Instant Notifications</h3>
-              <p>
-                Immediately sends alerts to pre‑saved relatives, nearby hospitals, and
-                emergency services with key accident details.
-              </p>
+            <div class="problem-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.05s;">
+              <span class="problem-mark">❌</span>
+              <h3>Emergency Delayed Information</h3>
+              <p>Trauma centers and dispatch receive incomplete, delayed, or inaccurate location details.</p>
             </div>
-            <div class="feature-card">
-              <h3>Location Tracking</h3>
-              <p>
-                Shares the exact accident location so help can reach the spot without
-                wasting critical time.
-              </p>
+            <div class="problem-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.1s;">
+              <span class="problem-mark">❌</span>
+              <h3>Unaware Family Members</h3>
+              <p>Relatives remain completely in the dark, unable to authorize quick medical operations or find loved ones.</p>
             </div>
-            <div class="feature-card">
-              <h3>Works for 2, 3 &amp; 4 Wheelers</h3>
-              <p>
-                Fits in car dashboards with attractive designs (flower pot, clock, etc.) and
-                comes as a smaller, compact unit for two‑wheelers.
-              </p>
+            <div class="problem-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.15s;">
+              <span class="problem-mark">❌</span>
+              <h3>Fatigue & Drowsiness Crashes</h3>
+              <p>Drivers fall asleep behind the wheel on long journeys, without a system warning them beforehand.</p>
             </div>
-            <div class="feature-card">
-              <h3>Always Connected</h3>
-              <p>
-                IoT connectivity keeps ResQLink online, ready to send alerts even when you
-                can’t reach your phone.
-              </p>
+            <div class="problem-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.2s;">
+              <span class="problem-mark">❌</span>
+              <h3>Unmonitored Public Transport</h3>
+              <p>Buses and shared vehicles have no active passenger wellness tracking or medical emergency alarms.</p>
             </div>
-            <div class="feature-card">
-              <h3>Built for Reliability</h3>
-              <p>
-                Rugged hardware and smart software logic reduce false alarms and ensure
-                dependable performance.
-              </p>
+            <div class="problem-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.25s;">
+              <span class="problem-mark">❌</span>
+              <h3>Dashcams Only Record</h3>
+              <p>Existing passive dashcams serve as witnesses after a crash—they don't act to save lives in real time.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Solution Section -->
+      <section id="solution" class="section">
+        <div class="container">
+          <div class="section-header animate-in" data-animation="fade-in-up">
+            <span class="section-tag">THE REVOLUTIONARY SOLUTION</span>
+            <h2>Meet ACC2NOT</h2>
+            <p>
+              A compact AI-powered vehicle companion that continuously understands what's happening inside and outside your vehicle to guard your life.
+            </p>
+          </div>
+
+          <!-- Technical Concept Showcase Gallery -->
+          <div class="solution-gallery animate-in" data-animation="fade-in-up">
+            <div class="gallery-grid">
+              <div class="gallery-item mouse-glow">
+                <div class="gallery-icon-wrapper">
+                  <i class="fas fa-microchip"></i>
+                </div>
+                <h3 class="gallery-caption">AI Mobility Hardware</h3>
+                <p class="gallery-description">
+                  Premium all-in-one vehicle camera and sensor hub with active on-device AI processors.
+                </p>
+              </div>
+              <div class="gallery-item mouse-glow">
+                <div class="gallery-icon-wrapper">
+                  <i class="fas fa-road"></i>
+                </div>
+                <h3 class="gallery-caption">Cabin & Road Tracking</h3>
+                <p class="gallery-description">
+                  Dual-lens real-time monitoring of driver attention and exterior traffic hazards.
+                </p>
+              </div>
+              <div class="gallery-item mouse-glow">
+                <div class="gallery-icon-wrapper">
+                  <i class="fas fa-satellite-dish"></i>
+                </div>
+                <h3 class="gallery-caption">Emergency Dispatch Link</h3>
+                <p class="gallery-description">
+                  Automated instant cellular IoT alerts to trigger trauma centers and family responders.
+                </p>
+              </div>
+              <div class="gallery-item mouse-glow">
+                <div class="gallery-icon-wrapper">
+                  <i class="fas fa-microphone"></i>
+                </div>
+                <h3 class="gallery-caption">AI Voice Companion</h3>
+                <p class="gallery-description">
+                  Hands-free, natural conversation for live trip guidance, fatigue checks, and voice commands.
+                </p>
+              </div>
             </div>
           </div>
 
-          <div class="section-cta">
-            <a
-              href="https://forms.gle/tWVrRKinJT69oQB28"
-              class="btn primary-btn"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Buy / Pre‑Book ResQLink
-            </a>
+          <!-- Features Combined Platform -->
+          <div class="platform-integration-box animate-in" data-animation="fade-in-up">
+            <h3>ACC2NOT Combines Seven Capabilities Into One Platform</h3>
+            <div class="integration-tags">
+              <span class="int-tag"><i class="fas fa-video"></i> AI Dashcam</span>
+              <span class="int-tag"><i class="fas fa-car-burst"></i> Accident Detection</span>
+              <span class="int-tag"><i class="fas fa-eye"></i> Driver Monitoring</span>
+              <span class="int-tag"><i class="fas fa-heartbeat"></i> Passenger Safety</span>
+              <span class="int-tag"><i class="fas fa-bell"></i> Emergency Alerts</span>
+              <span class="int-tag"><i class="fas fa-robot"></i> Voice Assistant</span>
+              <span class="int-tag"><i class="fas fa-chart-line"></i> Fleet Analytics</span>
+            </div>
           </div>
         </div>
       </section>
 
       <!-- How It Works Section -->
-      <section class="section">
+      <section id="how-it-works" class="section section-alt">
         <div class="container">
-          <div class="section-header">
-            <h2>How ResQLink Works</h2>
-            <p>A simple flow from crash detection to life‑saving response.</p>
+          <div class="section-header animate-in" data-animation="fade-in-up">
+            <span class="section-tag">OPERATIONAL STEPS</span>
+            <h2>How It Works</h2>
+            <p>A continuous safety cycle designed to observe, analyze, and act dynamically.</p>
           </div>
-          <div class="steps-grid">
-            <div class="step">
-              <span class="step-number">1</span>
-              <h3>Senses an Accident</h3>
+
+          <div class="timeline-stepper">
+            <div class="timeline-line">
+              <div class="timeline-progress-fill"></div>
+            </div>
+
+            <!-- Step 1 -->
+            <div class="timeline-step animate-in" data-animation="fade-in-up">
+              <div class="step-badge">
+                <span class="step-num">01</span>
+              </div>
+              <div class="step-visual">
+                <i class="fas fa-video"></i>
+              </div>
+              <div class="step-content">
+                <h3>1. Observe</h3>
+                <p>
+                  ACC2NOT uses high-resolution front and cabin cameras to continuously monitor road conditions, driver behavior, passenger wellbeing, and traffic situations.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="timeline-step animate-in" data-animation="fade-in-up" style="animation-delay: 0.1s;">
+              <div class="step-badge">
+                <span class="step-num">02</span>
+              </div>
+              <div class="step-visual">
+                <i class="fas fa-brain"></i>
+              </div>
+              <div class="step-content">
+                <h3>2. Understand</h3>
+                <p>
+                  Advanced on-device AI models analyze visual and telemetry inputs to instantly identify drowsiness, distractions, dangerous driving maneuvers, medical distress, and accident events.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="timeline-step animate-in" data-animation="fade-in-up" style="animation-delay: 0.2s;">
+              <div class="step-badge">
+                <span class="step-num">03</span>
+              </div>
+              <div class="step-visual">
+                <i class="fas fa-bolt"></i>
+              </div>
+              <div class="step-content">
+                <h3>3. Act</h3>
+                <p>
+                  The system takes immediate, life-saving measures: triggers automated emergency alarms, shares real-time GPS coordinates, alerts family members, uploads evidence footage, and guides the driver via the interactive AI Voice Assistant.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Interactive Simulator Section -->
+      <section id="simulator" class="section">
+        <div class="container">
+          <div class="section-header animate-in" data-animation="fade-in-up">
+            <span class="section-tag">LIVE SIMULATION</span>
+            <h2>ACC2NOT Emergency Console</h2>
+            <p>
+              Experience the life-saving reaction speed. Click the impact trigger to simulate how ACC2NOT responds when an accident occurs.
+            </p>
+          </div>
+
+          <div class="simulator-layout">
+            <!-- Control Board Panel -->
+            <div class="sim-panel console-panel animate-in" data-animation="fade-in-right">
+              <div class="panel-header">
+                <div class="window-controls">
+                  <span class="win-dot red"></span>
+                  <span class="win-dot yellow"></span>
+                  <span class="win-dot green"></span>
+                </div>
+                <div class="panel-title"><i class="fas fa-terminal"></i> ACC2NOT System Monitor</div>
+              </div>
+              <div class="panel-body">
+                <div class="device-status-bar">
+                  <span class="pulse-indicator status-online" id="sim-indicator"></span>
+                  <span class="status-lbl" id="sim-status-lbl">SYSTEM CONNECTED & MONITORING</span>
+                </div>
+
+                <div class="readout-grid">
+                  <div class="readout-card">
+                    <span class="readout-title">VELOCITY</span>
+                    <span class="readout-data" id="sim-speed">58 km/h</span>
+                  </div>
+                  <div class="readout-card">
+                    <span class="readout-title">ACCELERATIVE FORCE</span>
+                    <span class="readout-data" id="sim-gforce">1.02 G</span>
+                  </div>
+                  <div class="readout-card">
+                    <span class="readout-title">GPS TELEMETRY</span>
+                    <span class="readout-data" id="sim-gps">26.1425° N, 91.7381° E</span>
+                  </div>
+                </div>
+
+                <div class="action-dock">
+                  <button class="btn trigger-btn" id="trigger-impact-btn">
+                    <i class="fas fa-car-burst"></i> TRIGGER SIMULATED IMPACT
+                  </button>
+                  <button class="btn cancel-btn hidden" id="cancel-sos-btn">
+                    CANCEL SOS TRIGGER <span class="cancel-timer" id="cancel-countdown">5s</span>
+                  </button>
+                </div>
+
+                <div class="terminal-log-wrapper">
+                  <div class="terminal-header">CONSOLE LOG OUTPUT</div>
+                  <div class="terminal-log" id="terminal-output">
+                    <div class="log-line text-green">[info] ACC2NOT OS v2.0.1 initialized.</div>
+                    <div class="log-line text-blue">[info] Cellular IoT connection: ACTIVE. Signal Strength: 98%</div>
+                    <div class="log-line text-yellow">[info] Vision AI & Drowsiness Tracker: CALIBRATED.</div>
+                    <div class="log-line">> Monitoring cabin & road... system active.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mobile Display Panel -->
+            <div class="sim-panel phone-panel animate-in" data-animation="fade-in-left">
+              <div class="phone-frame">
+                <div class="phone-camera"></div>
+                <div class="phone-screen">
+                  <div class="phone-status-bar">
+                    <span class="phone-clock">11:30 PM</span>
+                    <div class="phone-sensors">
+                      <i class="fas fa-signal"></i>
+                      <i class="fas fa-wifi"></i>
+                      <i class="fas fa-battery-full"></i>
+                    </div>
+                  </div>
+                  
+                  <!-- Phone Home Screen State -->
+                  <div class="phone-app-screen active" id="phone-screen-home">
+                    <div class="wallpaper-glow"></div>
+                    <div class="app-layout">
+                      <div class="app-element chat-trigger-app" id="whatsapp-icon-btn">
+                        <div class="app-icon-bg bg-whatsapp">
+                          <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <span class="app-lbl">WhatsApp</span>
+                      </div>
+                      <div class="app-element">
+                        <div class="app-icon-bg bg-maps">
+                          <i class="fas fa-map-pin"></i>
+                        </div>
+                        <span class="app-lbl">Maps</span>
+                      </div>
+                      <div class="app-element">
+                        <div class="app-icon-bg bg-phone">
+                          <i class="fas fa-phone-flip"></i>
+                        </div>
+                        <span class="app-lbl">Phone</span>
+                      </div>
+                      <div class="app-element">
+                        <div class="app-icon-bg bg-safety">
+                          <i class="fas fa-shield-heart"></i>
+                        </div>
+                        <span class="app-lbl">ACC2NOT</span>
+                      </div>
+                    </div>
+
+                    <!-- Push Notification Banner -->
+                    <div class="push-notification hidden" id="phone-notification">
+                      <div class="notif-top">
+                        <i class="fab fa-whatsapp"></i>
+                        <span class="notif-app">WHATSAPP</span>
+                        <span class="notif-time">now</span>
+                      </div>
+                      <div class="notif-body">
+                        <strong>ACC2NOT Emergency Alert!</strong>
+                        <p>Immediate action needed. Tap to view location coordinates.</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- WhatsApp Chat State -->
+                  <div class="phone-app-screen hidden" id="phone-screen-chat">
+                    <div class="chat-bar">
+                      <i class="fas fa-arrow-left" id="chat-back-arrow"></i>
+                      <div class="chat-avatar-circle">
+                        <i class="fas fa-user-shield"></i>
+                      </div>
+                      <div class="chat-meta">
+                        <span class="chat-user-title">ACC2NOT SOS Dispatch</span>
+                        <span class="chat-subtitle">Verified Alert System</span>
+                      </div>
+                    </div>
+                    <div class="chat-scroller" id="chat-messages-container">
+                      <div class="chat-system-date">TODAY</div>
+                      <div class="msg-bubble system-info-bubble">
+                        Messages to this chat are protected by cellular IoT encryption protocols.
+                      </div>
+                    </div>
+                    <div class="chat-input-bar">
+                      <i class="far fa-face-smile"></i>
+                      <div class="mock-input-field">Type a message...</div>
+                      <i class="fas fa-microphone"></i>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Features Section -->
+      <section id="features" class="section section-alt">
+        <div class="container">
+          <div class="section-header animate-in" data-animation="fade-in-up">
+            <span class="section-tag">COMPREHENSIVE GUARDIAN SYSTEM</span>
+            <h2>Core Features</h2>
+            <p>
+              ACC2NOT works as a multi-layered life-saving companion protecting the road ahead and the cabin inside.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <!-- Feature 1 -->
+            <div class="feature-card mouse-glow animate-in" data-animation="fade-in-up">
+              <div class="feature-icon-wrapper">
+                <i class="fas fa-car-burst"></i>
+              </div>
+              <h3>🚨 Intelligent Accident Detection</h3>
               <p>
-                On‑board sensors continuously monitor movement and impact patterns to
-                identify a possible crash.
+                When a crash is detected: verifies the accident event, captures real-time video evidence, determines the exact GPS coordinates, notifies emergency contacts, and shares live tracking coordinates.
+              </p>
+              <span class="feature-goal">Goal: Reduce emergency response time and save lives.</span>
+            </div>
+            <!-- Feature 2 -->
+            <div class="feature-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.05s;">
+              <div class="feature-icon-wrapper">
+                <i class="fas fa-eye"></i>
+              </div>
+              <h3>👁️ Driver Monitoring System</h3>
+              <p>
+                Actively tracks driver fatigue indicators. Detects eye closure, yawning, signs of drowsiness, phone distractions, and dangerous behaviors to deliver instant audio-visual warnings before accidents happen.
               </p>
             </div>
-            <div class="step">
-              <span class="step-number">2</span>
-              <h3>Confirms the Event</h3>
+            <!-- Feature 3 -->
+            <div class="feature-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.1s;">
+              <div class="feature-icon-wrapper">
+                <i class="fas fa-heartbeat"></i>
+              </div>
+              <h3>❤️ Passenger Safety Monitoring</h3>
               <p>
-                Smart logic filters out normal bumps and sudden brakes to avoid false
-                triggers.
+                Perfect for families, school buses, public transit, and elderly transport. Continually scans passenger areas to detect fainting, acute medical distress, or prolonged inactivity.
               </p>
             </div>
-            <div class="step">
-              <span class="step-number">3</span>
-              <h3>Sends Alerts Automatically</h3>
+            <!-- Feature 4 -->
+            <div class="feature-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.15s;">
+              <div class="feature-icon-wrapper">
+                <i class="fas fa-robot"></i>
+              </div>
+              <h3>🤖 AI Voice Companion</h3>
               <p>
-                If an accident is confirmed, ResQLink immediately sends alerts with location
-                and basic info.
+                Enables natural voice conversations while driving. Command it to check traffic conditions, call your emergency contact, suggest nearby rest stops, or answer questions—completely hands-free.
               </p>
             </div>
-            <div class="step">
-              <span class="step-number">4</span>
-              <h3>Help Reaches Faster</h3>
+            <!-- Feature 5 -->
+            <div class="feature-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.2s;">
+              <div class="feature-icon-wrapper">
+                <i class="fas fa-smile"></i>
+              </div>
+              <h3>😊 Wellness Assistant</h3>
               <p>
-                Relatives, hospitals, and police can act quickly, improving the chances of
-                saving lives.
+                Long-distance travel is demanding. ACC2NOT reads emotional stress cues and driver fatigue to suggest breaks, play calming music, and start conversational engagement to keep you awake.
               </p>
+            </div>
+            <!-- Feature 6 -->
+            <div class="feature-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.25s;">
+              <div class="feature-icon-wrapper">
+                <i class="fas fa-video"></i>
+              </div>
+              <h3>📹 Smart Dashcam</h3>
+              <p>
+                Unlike traditional dashcams, ACC2NOT understands events. Automatically logs near-collisions, tailgating, wrong-way driving, and sudden braking, instantly archiving critical clips to the cloud.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why ACC2NOT Section -->
+      <section id="comparison" class="section">
+        <div class="container">
+          <div class="section-header animate-in" data-animation="fade-in-up">
+            <span class="section-tag">COMPETITIVE COMPARISON</span>
+            <h2>Why ACC2NOT Is Different</h2>
+            <p>Traditional devices record the past. ACC2NOT acts in the present to secure your future.</p>
+          </div>
+
+          <div class="table-wrapper animate-in" data-animation="fade-in-up">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Features</th>
+                  <th>Dashcam</th>
+                  <th>GPS Tracker</th>
+                  <th>Voice Assistant</th>
+                  <th class="table-highlight">ACC2NOT</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Video Recording</td>
+                  <td>✅</td>
+                  <td>❌</td>
+                  <td>❌</td>
+                  <td class="table-highlight">✅</td>
+                </tr>
+                <tr>
+                  <td>Accident Detection</td>
+                  <td>⚠️ <span class="table-note">Impact only</span></td>
+                  <td>❌</td>
+                  <td>❌</td>
+                  <td class="table-highlight">✅</td>
+                </tr>
+                <tr>
+                  <td>Emergency Alerts</td>
+                  <td>❌</td>
+                  <td>❌</td>
+                  <td>❌</td>
+                  <td class="table-highlight">✅</td>
+                </tr>
+                <tr>
+                  <td>Driver Monitoring</td>
+                  <td>❌</td>
+                  <td>❌</td>
+                  <td>❌</td>
+                  <td class="table-highlight">✅</td>
+                </tr>
+                <tr>
+                  <td>Passenger Monitoring</td>
+                  <td>❌</td>
+                  <td>❌</td>
+                  <td>❌</td>
+                  <td class="table-highlight">✅</td>
+                </tr>
+                <tr>
+                  <td>AI Companion</td>
+                  <td>❌</td>
+                  <td>❌</td>
+                  <td>✅</td>
+                  <td class="table-highlight">✅</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Who Is It For Section -->
+      <section id="audience" class="section section-alt">
+        <div class="container">
+          <div class="section-header animate-in" data-animation="fade-in-up">
+            <span class="section-tag">VERSATILE ENCOUNTERS</span>
+            <h2>Who Is It For?</h2>
+            <p>ACC2NOT scales across diverse sectors, bringing vital safety layers to every driver.</p>
+          </div>
+
+          <div class="audience-grid">
+            <div class="audience-card mouse-glow animate-in" data-animation="fade-in-up">
+              <div class="card-icon"><i class="fas fa-car"></i></div>
+              <h3>Personal Vehicles</h3>
+              <p>Peace of mind for families, daily commuters, teen drivers, and senior citizens on daily trips.</p>
+            </div>
+            <div class="audience-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.05s;">
+              <div class="card-icon"><i class="fas fa-taxi"></i></div>
+              <h3>Commercial Drivers</h3>
+              <p>Essential fatigue tracking and roadside assistance for taxi, delivery, truck, and rideshare operators.</p>
+            </div>
+            <div class="audience-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.1s;">
+              <div class="card-icon"><i class="fas fa-bus"></i></div>
+              <h3>Public Transport</h3>
+              <p>Passenger safety monitoring and alert protocols for school buses, shuttles, and tourism fleets.</p>
+            </div>
+            <div class="audience-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.15s;">
+              <div class="card-icon"><i class="fas fa-boxes-packing"></i></div>
+              <h3>Fleet Operators</h3>
+              <p>Advanced telemetry scoring, real-time tracking, and risk analytics for logistics networks.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Business Benefits Section -->
+      <section id="benefits" class="section">
+        <div class="container">
+          <div class="section-header animate-in" data-animation="fade-in-up">
+            <span class="section-tag">VALUE PROPOSITION</span>
+            <h2>Business & Personal Benefits</h2>
+            <p>Creating safer roads results in massive efficiency, safety, and financial benefits.</p>
+          </div>
+
+          <div class="benefits-grid">
+            <div class="benefit-card mouse-glow animate-in" data-animation="fade-in-up">
+              <h3>For Drivers</h3>
+              <ul>
+                <li><i class="fas fa-shield-halved text-green"></i> Safer journeys and reduced driver errors</li>
+                <li><i class="fas fa-user-doctor text-cyan"></i> Instant emergency trauma center dispatch</li>
+                <li><i class="fas fa-circle-check text-green"></i> Audio alerts before fatigue sets in</li>
+              </ul>
+            </div>
+            <div class="benefit-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.05s;">
+              <h3>For Families</h3>
+              <ul>
+                <li><i class="fas fa-heart text-red"></i> 24/7 security for loved ones on the road</li>
+                <li><i class="fas fa-map-location-dot text-cyan"></i> Immediate notification with location links</li>
+                <li><i class="fas fa-message text-green"></i> Instant WhatsApp SOS chat groups</li>
+              </ul>
+            </div>
+            <div class="benefit-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.1s;">
+              <h3>For Fleet Operators</h3>
+              <ul>
+                <li><i class="fas fa-chart-line text-cyan"></i> Driver safety scoring & incident reports</li>
+                <li><i class="fas fa-wallet text-green"></i> Reduced asset damage and liability risks</li>
+                <li><i class="fas fa-route text-cyan"></i> Continuous route telemetry analytics</li>
+              </ul>
+            </div>
+            <div class="benefit-card mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.15s;">
+              <h3>For Insurance Companies</h3>
+              <ul>
+                <li><i class="fas fa-percent text-green"></i> Lower claim payouts due to preventive alerts</li>
+                <li><i class="fas fa-file-invoice-dollar text-cyan"></i> Indisputable accident verification records</li>
+                <li><i class="fas fa-hand-holding-hand text-green"></i> Incentivized safety plans for customers</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Future Roadmap Section -->
+      <section id="roadmap" class="section section-alt">
+        <div class="container">
+          <div class="section-header animate-in" data-animation="fade-in-up">
+            <span class="section-tag">EVOLUTION MAP</span>
+            <h2>Future Roadmap</h2>
+            <p>Our commitment to continuous innovation in smart vehicle safety systems.</p>
+          </div>
+
+          <div class="roadmap-grid">
+            <div class="roadmap-phase phase-today mouse-glow animate-in" data-animation="fade-in-up">
+              <div class="phase-header">TODAY</div>
+              <ul class="phase-items">
+                <li><i class="fas fa-circle-check text-green"></i> High-G Accident Detection</li>
+                <li><i class="fas fa-circle-check text-green"></i> Cellular GPS Emergency Broadcast</li>
+                <li><i class="fas fa-circle-check text-green"></i> Cloud Dashcam Clip Archives</li>
+                <li><i class="fas fa-circle-check text-green"></i> Driver Fatigue AI Telemetry</li>
+              </ul>
+            </div>
+            <div class="roadmap-phase phase-tomorrow mouse-glow animate-in" data-animation="fade-in-up" style="animation-delay: 0.1s;">
+              <div class="phase-header">TOMORROW</div>
+              <ul class="phase-items">
+                <li><i class="fas fa-circle-dot text-cyan"></i> Accident & Collision Prediction</li>
+                <li><i class="fas fa-circle-dot text-cyan"></i> Real-time Vehicle Health Diagnostics</li>
+                <li><i class="fas fa-circle-dot text-cyan"></i> Automated Insurance Claim Filings</li>
+                <li><i class="fas fa-circle-dot text-cyan"></i> Smart City Emergency Mesh Link</li>
+                <li><i class="fas fa-circle-dot text-cyan"></i> V2V (Vehicle-to-Vehicle) Alerts</li>
+                <li><i class="fas fa-circle-dot text-cyan"></i> Multilingual Localized AI Assistant</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Social Impact Section -->
+      <section id="impact" class="section">
+        <div class="container">
+          <div class="impact-content mouse-glow animate-in" data-animation="fade-in-up">
+            <div class="impact-text-wrapper">
+              <span class="section-tag">OUR MISSION</span>
+              <h2>Building Safer Roads for Everyone</h2>
+              <p>
+                ACC2NOT is built with a singular vision: reducing vehicular trauma. By eliminating response delays, alerting drivers before sleep strikes, and offering intelligent companionship, we are engineering a safer, more responsive global road network.
+              </p>
+              <ul class="impact-bullets">
+                <li><i class="fas fa-shield-heart text-red"></i> Automatically saves lives by cutting response times in half</li>
+                <li><i class="fas fa-eye text-cyan"></i> Promotes driver wellbeing and stress reduction</li>
+                <li><i class="fas fa-bus text-green"></i> Protects public transports and school vehicles</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA Section -->
+      <section class="section section-alt final-cta-section">
+        <div class="container text-center">
+          <div class="section-header animate-in" data-animation="fade-in-up">
+            <h2>Ready to Make Every Journey Safer?</h2>
+            <p>Join the future of intelligent mobility and lock early access pricing today.</p>
+            <div class="final-cta-dock">
+              <a
+                href="https://forms.gle/tWVrRKinJT69oQB28"
+                class="btn primary-btn btn-magnetic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Join Waitlist →
+              </a>
             </div>
           </div>
         </div>
       </section>
 
       <!-- Contact Section -->
-      <section id="contact" class="section section-alt">
-        <div class="container contact-container">
-          <div class="contact-info">
-            <h2>Contact Us</h2>
+      <section id="contact" class="section">
+        <div class="container contact-grid">
+          <div class="contact-info-panel animate-in" data-animation="fade-in-right">
+            <span class="section-tag">CONNECT WITH US</span>
+            <h2>Get In Touch</h2>
             <p>
-              Interested in ResQLink or want to collaborate? Share your details and we’ll
-              reach out to you.
+              Have questions about ACC2NOT integration, commercial partner inquiries, or early developer access? Contact our core team.
             </p>
-            <ul class="contact-details">
-              <li><strong>Email:</strong> <span>contactrubul@gmail.com</span></li>
-              <li><strong>Phone:</strong> <span>+91 91013 10753</span></li>
-              <li><strong>Location:</strong> <span>Assam, India</span></li>
+            
+            <ul class="contact-card-list">
+              <li>
+                <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+                <div class="contact-item-text">
+                  <span class="contact-item-lbl">Email Address</span>
+                  <a href="mailto:rubulhoquechoudhury8@gmail.com" class="contact-item-val">rubulhoquechoudhury8@gmail.com</a>
+                </div>
+              </li>
+              <li>
+                <div class="contact-item-icon"><i class="fas fa-phone-volume"></i></div>
+                <div class="contact-item-text">
+                  <span class="contact-item-lbl">Call / Inquiries</span>
+                  <a href="tel:+917086524249" class="contact-item-val">+91 70865 24249</a>
+                </div>
+              </li>
+              <li>
+                <div class="contact-item-icon"><i class="fas fa-map-location"></i></div>
+                <div class="contact-item-text">
+                  <span class="contact-item-lbl">Location Office</span>
+                  <span class="contact-item-val">Assam, India</span>
+                </div>
+              </li>
             </ul>
-            <div class="contact-actions">
+
+            <div class="contact-shortcut-links">
               <a
-                href="mailto:contactrubul@gmail.com"
-                class="btn primary-btn contact-btn"
+                href="mailto:rubulhoquechoudhury8@gmail.com"
+                class="btn primary-btn btn-magnetic"
               >
-                Email Us
+                <i class="fas fa-envelope"></i> Email Us
               </a>
               <a
-                href="https://wa.me/+919101310753"
+                href="https://wa.me/+917086524249"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn ghost-btn contact-btn"
+                class="btn ghost-btn btn-magnetic"
               >
-                WhatsApp
+                <i class="fab fa-whatsapp"></i> WhatsApp
               </a>
             </div>
           </div>
 
-          <div class="contact-form">
-            <iframe
-              src="https://forms.gle/QXLr8agkyABb1Txf8"
-              title="ResQLink Contact / Wishlist Form"
-              loading="lazy"
-              width="100%"
-              height="520"
-              style="border: 0;"
-              allowfullscreen
-            ></iframe>
+          <!-- Glassmorphic Form wrapper -->
+          <div class="contact-form-card mouse-glow animate-in" data-animation="fade-in-left">
+            <h3>Send a Message</h3>
+            <form id="contactForm" class="cyber-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">FULL NAME</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="John Doe"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">EMAIL ADDRESS</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="john@example.com"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="message">MESSAGE / INQUIRY</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Ask us anything about ACC2NOT..."
+                    required
+                  ></textarea>
+                </div>
+              </div>
+              <button type="submit" class="btn primary-btn full-width btn-magnetic">
+                Send SOS Request
+              </button>
+              <div id="formStatus" class="form-status-msg"></div>
+            </form>
           </div>
         </div>
       </section>
     </main>
 
+    <!-- Footer -->
     <footer class="site-footer">
-      <div class="container footer-container">
-        <p>&copy; <span id="year"></span> ResQLink. All rights reserved.</p>
+      <div class="container footer-content">
+        <div class="footer-left">
+          <a href="#home" class="logo logo-link">
+            <div class="logo-circle">
+              <img
+                src="images/ResQLink logo.png"
+                alt="ACC2NOT logo"
+                class="logo-image"
+              />
+            </div>
+            <span class="logo-text">ACC2NOT</span>
+          </a>
+          <p class="footer-desc">
+            Life-Saving AI Mobility Companion & Real-Time Response Telemetry.
+          </p>
+        </div>
+        <div class="footer-right">
+          <p>&copy; <span id="year"></span> ACC2NOT. All rights reserved.</p>
+        </div>
       </div>
     </footer>
 
+    <!-- Scroll To Top Button -->
+    <button id="scrollToTopBtn" class="scroll-to-top" title="Go to top">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JS Core Libraries (GSAP, ScrollTrigger, Lenis) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.29/dist/lenis.min.js"></script>
+    
     <script src="script.js"></script>
   </body>
 </html>
-
-
